@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:50:31.850Z",
+ "generated": "2026-12-05T08:55:57.137Z",
  "source": "Rijkswaterstaat ddapi20 OphalenLaatsteWaarnemingen",
  "stations": [
   {
@@ -8,26 +8,26 @@
    "lat": 52.7503,
    "lon": 5.265,
    "temp": 4,
-   "temp_ts": "2026-12-05T01:20:00.000+01:00"
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "haringvliet.3",
    "naam": "Haringvliet, Kier3",
    "lat": 51.826,
    "lon": 4.0512,
-   "temp": 5.2,
-   "temp_ts": "2026-12-05T01:20:00.000+01:00"
+   "temp": 5.3,
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "hoekvanholland",
    "naam": "Hoek van Holland",
    "lat": 51.9769,
    "lon": 4.1198,
-   "wind_ms": 2.35,
-   "wind_ts": "2026-12-05T01:10:00.000+01:00",
-   "dir": 48.6,
-   "temp": 8.2,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "wind_ms": 2.16,
+   "wind_ts": "2026-12-05T09:30:00.000+01:00",
+   "dir": 100.1,
+   "temp": 7,
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "ijgeul.1",
@@ -35,41 +35,41 @@
    "lat": 52.4639,
    "lon": 4.5176,
    "wind_ms": 0,
-   "wind_ts": "2026-12-05T01:30:00.000+01:00"
+   "wind_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "ijmuiden.buitenhaven",
    "naam": "IJmuiden, buitenhaven",
    "lat": 52.463,
    "lon": 4.555,
-   "temp": 7.8,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "temp": 7.9,
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "ijmuiden.havenhoofd.zuid",
    "naam": "IJmuiden, havenhoofd zuid",
    "lat": 52.4637,
    "lon": 4.5323,
-   "wind_ms": 1.14,
-   "wind_ts": "2026-12-05T01:20:00.000+01:00",
-   "dir": 75.3
+   "wind_ms": 2.06,
+   "wind_ts": "2026-12-05T09:30:00.000+01:00",
+   "dir": 101.6
   },
   {
    "code": "kamperland.schotsman",
    "naam": "Kamperland, Schotsman",
    "lat": 51.5816,
    "lon": 3.6433,
-   "temp": 5.7,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "temp": 5.6,
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "kats.zandkreeksluis.buiten",
    "naam": "Kats Zandkreeksluis buiten",
    "lat": 51.544,
    "lon": 3.8592,
-   "wind_ms": 1.56,
-   "wind_ts": "2026-12-05T01:30:00.000+01:00",
-   "dir": 58.8
+   "wind_ms": 2.27,
+   "wind_ts": "2026-12-05T09:30:00.000+01:00",
+   "dir": 86.5
   },
   {
    "code": "kornwerderzand.ijsselmeer.vaargeul",
@@ -77,47 +77,47 @@
    "lat": 53.0487,
    "lon": 5.3448,
    "temp": 3.9,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "markermeer.midden",
    "naam": "Markermeer, midden",
    "lat": 52.5317,
    "lon": 5.2312,
-   "wind_ms": 0.92,
-   "wind_ts": "2026-12-05T01:30:00.000+01:00",
-   "dir": 79.9
+   "wind_ms": 2.41,
+   "wind_ts": "2026-12-05T09:30:00.000+01:00",
+   "dir": 80.9
   },
   {
    "code": "rotterdamsehoek.ijsselmeer",
    "naam": "Rotterdamsehoek IJsselmeer",
    "lat": 52.7487,
    "lon": 5.552,
-   "wind_ms": 5.81,
-   "wind_ts": "2026-12-05T01:30:00.000+01:00",
-   "dir": 95.3,
+   "wind_ms": 2.31,
+   "wind_ts": "2026-12-05T09:30:00.000+01:00",
+   "dir": 100.4,
    "temp": 3.9,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   },
   {
    "code": "stellendam.haringvlietsluizen.schuif1",
    "naam": "Stellendam, Haringvlietsluizen",
    "lat": 51.8362,
    "lon": 4.0544,
-   "wind_ms": 1.4,
-   "wind_ts": "2026-12-05T01:30:00.000+01:00",
-   "dir": 71
+   "wind_ms": 2.2,
+   "wind_ts": "2026-12-05T09:40:00.000+01:00",
+   "dir": 100
   },
   {
    "code": "vlissingen",
    "naam": "Vlissingen",
    "lat": 51.442,
    "lon": 3.6,
-   "wind_ms": 3.27,
-   "wind_ts": "2026-12-05T01:10:00.000+01:00",
-   "dir": 95,
+   "wind_ms": 2.41,
+   "wind_ts": "2026-12-05T09:20:00.000+01:00",
+   "dir": 69,
    "temp": 7.2,
-   "temp_ts": "2026-12-05T01:30:00.000+01:00"
+   "temp_ts": "2026-12-05T09:30:00.000+01:00"
   }
  ]
 }
